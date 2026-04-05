@@ -1,0 +1,12 @@
+{
+  "name": "offline-tutor",
+  "private": true,
+  "workspaces": [
+    "apps/obsidian-plugin"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace apps/obsidian-plugin",
+    "check": "npm run check --workspace apps/obsidian-plugin",
+    "test:service": "cd services/tutor_service && uv run pytest"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "offline-tutor",
+  "name": "Offline Tutor",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Offline-first tutor bridge for Obsidian with local KG and Gemma-ready provider hooks.",
+  "author": "OpenAI Codex",
+  "isDesktopOnly": false
+}

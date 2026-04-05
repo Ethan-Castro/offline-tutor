@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TutorResponse",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "summary",
+    "answer_markdown",
+    "sources",
+    "follow_up_questions",
+    "practice_tasks",
+    "safety_flags",
+    "provider",
+    "fallback_used"
+  ],
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "answer_markdown": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "title",
+          "excerpt",
+          "score"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "excerpt": {
+            "type": "string"
+          },
+          "score": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "follow_up_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "practice_tasks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "safety_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "provider": {
+      "type": "string"
+    },
+    "fallback_used": {
+      "type": "boolean"
+    }
+  }
+}
